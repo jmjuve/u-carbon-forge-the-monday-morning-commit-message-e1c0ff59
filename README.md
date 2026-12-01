@@ -16,7 +16,7 @@ A make.fun bounty entry: one sentence, in the voice of a git commit message, exp
 python3 main.py
 ```
 
-This writes the line to `out/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set). The program validates the line is 1–140 non-whitespace characters and verifies the written file round-trips exactly.
+This writes the line to `out/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set). The program validates the line is exactly one line of 1–140 non-whitespace characters and verifies the written file round-trips exactly.
 
 ## Licence
 

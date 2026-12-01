@@ -15,6 +15,8 @@ MAX_CHARS = 140
 
 
 def main():
+    if "\n" in ENTRY or "\r" in ENTRY:
+        raise ValueError("Entry must be exactly one line, got an embedded newline")
     if not 1 <= len(ENTRY) <= MAX_CHARS or not ENTRY.strip():
         raise ValueError(
             f"Entry must be 1-{MAX_CHARS} non-whitespace characters, "
